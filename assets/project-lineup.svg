@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+<title id="title">My projects take the pitch</title>
+<desc id="desc">A football pitch lineup featuring HackHeritage ORCA-X, MEDISYNC, Eco-Connect, KYC and Blockchain, HACKNEX ESP32, my 3D portfolio, and this GitHub profile.</desc>
+<defs>
+  <linearGradient id="grass" x2="0" y2="1"><stop stop-color="#176b3b"/><stop offset="1" stop-color="#0c4029"/></linearGradient>
+  <pattern id="mow" width="160" height="600" patternUnits="userSpaceOnUse"><path fill="#fff" opacity=".045" d="M0 0h80v600H0z"/></pattern>
+  <filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <style>text{font-family:Arial,Helvetica,sans-serif}.label{font-size:17px;font-weight:700;letter-spacing:1.4px;fill:#f2f5e8}.sub{font-size:12px;font-weight:700;letter-spacing:2px;fill:#f6d56e}.num{font-size:16px;font-weight:900;fill:#07130c}</style>
+</defs>
+<rect width="1200" height="680" fill="#08100c"/>
+<rect x="34" y="34" width="1132" height="612" rx="18" fill="#14251b" stroke="#41634d" stroke-width="3"/>
+<rect x="58" y="58" width="1084" height="564" rx="8" fill="url(#grass)"/>
+<rect x="58" y="58" width="1084" height="564" rx="8" fill="url(#mow)"/>
+<g fill="none" stroke="#e7f1e6" stroke-opacity=".76" stroke-width="3">
+ <rect x="83" y="83" width="1034" height="514" rx="2"/><line x1="600" y1="83" x2="600" y2="597"/><circle cx="600" cy="340" r="89"/><circle cx="600" cy="340" r="4" fill="#e7f1e6"/>
+ <rect x="83" y="220" width="152" height="240"/><rect x="83" y="276" width="62" height="128"/><rect x="965" y="220" width="152" height="240"/><rect x="1055" y="276" width="62" height="128"/>
+</g>
+<g filter="url(#glow)">
+ <g transform="translate(218 326)"><circle r="29" fill="#34d6c3"/><text class="num" text-anchor="middle" y="6">01</text></g>
+ <g transform="translate(402 232)"><circle r="29" fill="#4fe08a"/><text class="num" text-anchor="middle" y="6">02</text></g>
+ <g transform="translate(402 450)"><circle r="29" fill="#82d957"/><text class="num" text-anchor="middle" y="6">03</text></g>
+ <g transform="translate(600 232)"><circle r="29" fill="#8f74ff"/><text class="num" text-anchor="middle" y="6">04</text></g>
+ <g transform="translate(798 450)"><circle r="29" fill="#ffbd58"/><text class="num" text-anchor="middle" y="6">05</text></g>
+ <g transform="translate(798 232)"><circle r="29" fill="#51b8ff"/><text class="num" text-anchor="middle" y="6">06</text></g>
+ <g transform="translate(982 326)"><circle r="29" fill="#f6d56e"/><text class="num" text-anchor="middle" y="6">07</text></g>
+</g>
+<g text-anchor="middle">
+ <text class="label" x="218" y="382">HACKHERITAGE · ORCA-X</text><text class="sub" x="218" y="405">THE EXPLORER</text>
+ <text class="label" x="402" y="288">MEDISYNC</text><text class="sub" x="402" y="311">THE MEDIC</text>
+ <text class="label" x="402" y="506">ECO-CONNECT</text><text class="sub" x="402" y="529">THE GUARDIAN</text>
+ <text class="label" x="600" y="288">KYC + BLOCKCHAIN</text><text class="sub" x="600" y="311">THE SENTINEL</text>
+ <text class="label" x="798" y="506">HACKNEX · ESP32</text><text class="sub" x="798" y="529">THE SCOUT</text>
+ <text class="label" x="798" y="288">3D PORTFOLIO</text><text class="sub" x="798" y="311">THE PLAYMAKER</text>
+ <text class="label" x="982" y="382">PROFILE · BUILD XI</text><text class="sub" x="982" y="405">THE MANAGER</text>
+</g>
+<text x="600" y="38" text-anchor="middle" fill="#f6d56e" font-size="17" font-weight="800" letter-spacing="5">MY PROJECTS · MY STARTING XI</text>
+</svg>
