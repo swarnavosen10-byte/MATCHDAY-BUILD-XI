@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="340" viewBox="0 0 1000 340" role="img" aria-labelledby="t d">
+<title id="t">Starting XI — Swarnavo's development formation</title><desc id="d">A pitch diagram with MEDISYNC as captain, Python and DSA in midfield, OpenCV and web skills on the wings, and a learn build improve forward line.</desc>
+<defs><linearGradient id="p" x2="0" y2="1"><stop stop-color="#14563a"/><stop offset="1" stop-color="#0b3022"/></linearGradient><pattern id="s" width="120" height="340" patternUnits="userSpaceOnUse"><path fill="#fff" opacity=".025" d="M0 0h60v340H0z"/></pattern></defs>
+<rect x="1" y="1" width="998" height="338" rx="16" fill="url(#p)" stroke="#4fe08a" stroke-opacity=".6"/><rect x="1" y="1" width="998" height="338" rx="16" fill="url(#s)"/>
+<g fill="none" stroke="#b4ecc5" stroke-opacity=".35" stroke-width="2"><rect x="28" y="25" width="944" height="290" rx="4"/><line x1="500" y1="25" x2="500" y2="315"/><circle cx="500" cy="170" r="58"/><circle cx="500" cy="170" r="3" fill="#b4ecc5"/><rect x="28" y="100" width="120" height="140"/><rect x="852" y="100" width="120" height="140"/></g>
+<text x="500" y="53" text-anchor="middle" fill="#f6c94a" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="4">CURRENT SQUAD · BUILDING FORM</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+ <g><circle cx="180" cy="170" r="34" fill="#f6c94a"/><text x="180" y="176" fill="#101a14" font-size="16" font-weight="800">CV</text><text x="180" y="222" fill="#f2f7f2" font-size="14" font-weight="700">OPENCV</text></g>
+ <g><circle cx="360" cy="125" r="34" fill="#f6c94a"/><text x="360" y="131" fill="#101a14" font-size="15" font-weight="800">PY</text><text x="360" y="177" fill="#f2f7f2" font-size="14" font-weight="700">PYTHON</text></g>
+ <g><circle cx="360" cy="220" r="34" fill="#f6c94a"/><text x="360" y="226" fill="#101a14" font-size="15" font-weight="800">DSA</text><text x="360" y="272" fill="#f2f7f2" font-size="14" font-weight="700">PROBLEM SOLVING</text></g>
+ <g><circle cx="640" cy="125" r="34" fill="#f6c94a"/><text x="640" y="131" fill="#101a14" font-size="14" font-weight="800">WEB</text><text x="640" y="177" fill="#f2f7f2" font-size="14" font-weight="700">HTML · CSS · JS</text></g>
+ <g><circle cx="640" cy="220" r="34" fill="#f6c94a"/><text x="640" y="226" fill="#101a14" font-size="14" font-weight="800">C++</text><text x="640" y="272" fill="#f2f7f2" font-size="14" font-weight="700">JAVA · VHDL</text></g>
+ <g><circle cx="820" cy="170" r="40" fill="#4fe08a" stroke="#e7fff0" stroke-width="2"/><text x="820" y="165" fill="#082115" font-size="14" font-weight="800">MEDI</text><text x="820" y="182" fill="#082115" font-size="14" font-weight="800">SYNC</text><text x="820" y="231" fill="#f2f7f2" font-size="14" font-weight="700">CAPTAIN · PROJECT</text></g>
+</g>
+</svg>
